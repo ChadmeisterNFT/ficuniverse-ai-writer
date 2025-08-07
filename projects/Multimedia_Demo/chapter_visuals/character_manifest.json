@@ -1,0 +1,14 @@
+{
+  "Aria": [
+    {
+      "character": "Aria",
+      "type": "character_portrait",
+      "timestamp": "2025-08-07T10:45:11.587473",
+      "success": true,
+      "image_url": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-J6sB9eghMdmfuHpYdOhZzgNS/user-z3EECxGmFNjkDLpcdjmxyVEh/img-xxhCLjGiHAlw7QfDPD3kzAbJ.png?st=2025-08-07T09%3A45%3A26Z&se=2025-08-07T11%3A45%3A26Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=475fd488-6c59-44a5-9aa9-31c4db451bea&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-07T09%3A55%3A47Z&ske=2025-08-08T09%3A55%3A47Z&sks=b&skv=2024-08-04&sig=uisjJ0zoKZYGMRio/QYHL0y%2BRqoUL2vTOd%2BlPspXwCs%3D",
+      "image_path": "projects/Multimedia_Demo/chapter_visuals/character_portrait.png",
+      "prompt_used": "Create a detailed character portrait: A young elven scholar with silver hair and piercing green eyes. Wears flowing robes adorned with ancient runes. Carries herself with quiet confidence.\n        \n        Style: portrait portrait\n        Focus: Face and upper body, capturing personality\n        Quality: High detail, professional character art\n        Background: Simple or contextually appropriate\n        Expression: Matches character personality and role",
+      "engine_used": "dalle-3"
+    }
+  ]
+}

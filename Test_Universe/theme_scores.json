@@ -1,0 +1,15 @@
+{
+  "scores": [
+    {
+      "chapter": 1,
+      "theme": "test_theme",
+      "score": 8,
+      "explanation": "Test explanation",
+      "timestamp": "2025-08-07T04:58:51.381452"
+    }
+  ],
+  "declared_themes": [
+    "test_theme"
+  ],
+  "created": "2025-08-07T04:58:51.381447"
+}

@@ -1,0 +1,81 @@
+{
+  "scores": [
+    {
+      "chapter": 1,
+      "theme": "identity",
+      "score": 8,
+      "explanation": "Strong exploration of Zara's dual nature as hacker and corporate tool",
+      "timestamp": "2025-08-07T04:56:55.113817"
+    },
+    {
+      "chapter": 1,
+      "theme": "rebellion",
+      "score": 6,
+      "explanation": "Beginning hints of anti-corporate sentiment",
+      "timestamp": "2025-08-07T04:56:55.116482"
+    },
+    {
+      "chapter": 1,
+      "theme": "technology",
+      "score": 9,
+      "explanation": "Extensive use of neural technology and cybernetics",
+      "timestamp": "2025-08-07T04:56:55.118982"
+    },
+    {
+      "chapter": 1,
+      "theme": "freedom",
+      "score": 4,
+      "explanation": "Theme present but not fully developed yet",
+      "timestamp": "2025-08-07T04:56:55.121894"
+    },
+    {
+      "chapter": 2,
+      "theme": "identity",
+      "score": 7,
+      "explanation": "Continued identity conflict through Marcus relationship",
+      "timestamp": "2025-08-07T04:56:55.124540"
+    },
+    {
+      "chapter": 2,
+      "theme": "technology",
+      "score": 8,
+      "explanation": "Neural interface complications create tension",
+      "timestamp": "2025-08-07T04:56:55.127047"
+    },
+    {
+      "chapter": 2,
+      "theme": "freedom",
+      "score": 6,
+      "explanation": "Growing desire to escape corporate control",
+      "timestamp": "2025-08-07T04:56:55.130026"
+    },
+    {
+      "chapter": 3,
+      "theme": "identity",
+      "score": 9,
+      "explanation": "Major identity revelation about true memories",
+      "timestamp": "2025-08-07T04:56:55.132777"
+    },
+    {
+      "chapter": 3,
+      "theme": "technology",
+      "score": 7,
+      "explanation": "Technology becomes both salvation and trap",
+      "timestamp": "2025-08-07T04:56:55.136991"
+    },
+    {
+      "chapter": 3,
+      "theme": "freedom",
+      "score": 8,
+      "explanation": "Active pursuit of freedom from corporate control",
+      "timestamp": "2025-08-07T04:56:55.139968"
+    }
+  ],
+  "declared_themes": [
+    "identity",
+    "rebellion",
+    "technology",
+    "freedom"
+  ],
+  "created": "2025-08-07T04:56:55.113808"
+}

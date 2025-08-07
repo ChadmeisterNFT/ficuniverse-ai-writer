@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "universe_name": "Demo_Universe",
+    "book_title": "The Demo Chronicles",
+    "genre": "fantasy",
+    "themes": [
+      "heroism",
+      "sacrifice"
+    ],
+    "tone": "epic",
+    "style_instruction": "",
+    "word_count_goal": 75000,
+    "current_chapter": 1,
+    "created_at": "2025-08-07T10:20:12.466326",
+    "last_updated": "2025-08-07T10:20:12.477850",
+    "session_id": "20250807_102012"
+  },
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_text": "The hero begins their journey...",
+      "chapter_summary": "Introduction of the protagonist",
+      "memory_updates": {},
+      "relationship_updates": {},
+      "theme_scores": {
+        "heroism": 8,
+        "sacrifice": 3
+      },
+      "timeline_events": [],
+      "word_count": 2500,
+      "completed_at": "2025-08-07T10:20:12.474529"
+    }
+  ],
+  "character_voices": {
+    "Hero": {
+      "style": "noble, formal",
+      "patterns": "uses \"indeed\" frequently",
+      "voice_note": "speaks with conviction"
+    },
+    "Villain": {
+      "style": "sarcastic, witty",
+      "patterns": "rhetorical questions",
+      "voice_note": "mocking tone"
+    }
+  },
+  "character_history": {
+    "Hero": [
+      {
+        "chapter": 1,
+        "trait": "determined",
+        "notes": "shows resolve in face of adversity"
+      }
+    ]
+  },
+  "session_notes": ""
+}

@@ -1,0 +1,48 @@
+{
+  "Dr. Sarah Chen": [
+    {
+      "chapter": 1,
+      "trait": "curious",
+      "notes": "Begins investigating memory anomalies",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:24:28.154005"
+    },
+    {
+      "chapter": 2,
+      "trait": "concerned",
+      "notes": "Discovers disturbing patterns in the data",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:24:28.155844"
+    },
+    {
+      "chapter": 3,
+      "trait": "determined",
+      "notes": "Decides to expose the truth despite risks",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:24:28.157885"
+    }
+  ],
+  "Marcus": [
+    {
+      "chapter": 1,
+      "trait": "skeptical",
+      "notes": "Doubts the memory research findings",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:24:28.160143"
+    },
+    {
+      "chapter": 2,
+      "trait": "worried",
+      "notes": "Becomes concerned about Sarah's safety",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:24:28.162098"
+    },
+    {
+      "chapter": 3,
+      "trait": "protective",
+      "notes": "Takes action to help Sarah",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:24:28.165719"
+    }
+  ]
+}

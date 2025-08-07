@@ -1,0 +1,24 @@
+{
+  "Dr. Sarah Chen": {
+    "style": "precise, scientific",
+    "tone": "analytical",
+    "speech_patterns": "uses technical terms, speaks in facts",
+    "vocabulary": "standard",
+    "accent_notes": "",
+    "personality_voice": "logical, methodical",
+    "example_phrases": "According to the data..., The evidence suggests...",
+    "voice_notes": "",
+    "last_updated": "2025-08-07T10:24:28.150282"
+  },
+  "Marcus": {
+    "style": "casual, emotional",
+    "tone": "passionate",
+    "speech_patterns": "interrupts, asks personal questions",
+    "vocabulary": "standard",
+    "accent_notes": "",
+    "personality_voice": "empathetic, intuitive",
+    "example_phrases": "But how do you feel?, Wait, that reminds me...",
+    "voice_notes": "",
+    "last_updated": "2025-08-07T10:24:28.152112"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "Aria": [
+    {
+      "chapter": 1,
+      "trait": "curious",
+      "notes": "Shows interest in ancient artifacts",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:20:12.988372"
+    },
+    {
+      "chapter": 3,
+      "trait": "determined",
+      "notes": "Decides to pursue the mystery despite warnings",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:20:12.990600"
+    },
+    {
+      "chapter": 5,
+      "trait": "conflicted",
+      "notes": "Struggles with moral implications of her discoveries",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:20:12.993861"
+    }
+  ],
+  "Rex": [
+    {
+      "chapter": 2,
+      "trait": "skeptical",
+      "notes": "Questions Aria's theories about the artifacts",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:20:12.996568"
+    },
+    {
+      "chapter": 4,
+      "trait": "protective",
+      "notes": "Becomes concerned for Aria's safety",
+      "evolution_type": "trait",
+      "timestamp": "2025-08-07T10:20:12.998672"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "universe_name": "Test_Universe",
+    "book_title": "Integration Test",
+    "genre": "sci-fi",
+    "themes": [
+      "technology",
+      "humanity"
+    ],
+    "tone": "balanced",
+    "style_instruction": "",
+    "word_count_goal": 60000,
+    "current_chapter": 0,
+    "created_at": "2025-08-07T10:22:02.606933",
+    "last_updated": "2025-08-07T10:22:02.607039",
+    "session_id": "20250807_102202"
+  },
+  "chapters": [],
+  "character_voices": {},
+  "character_history": {},
+  "session_notes": ""
+}

@@ -1,0 +1,14 @@
+{
+  "chapter_1": [
+    {
+      "chapter": 1,
+      "type": "chapter_art",
+      "timestamp": "2025-08-07T10:44:55.882449",
+      "success": true,
+      "image_url": "https://oaidalleapiprodscus.blob.core.windows.net/private/org-J6sB9eghMdmfuHpYdOhZzgNS/user-z3EECxGmFNjkDLpcdjmxyVEh/img-WKxmVgLt1j7I4ibnGb4obcq1.png?st=2025-08-07T09%3A45%3A10Z&se=2025-08-07T11%3A45%3A10Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=7aed557a-269d-4dda-ab8b-c66e34024151&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-07T10%3A45%3A10Z&ske=2025-08-08T10%3A45%3A10Z&sks=b&skv=2024-08-04&sig=t%2BVerQKqurtC3gq3hkGX%2BMpDcPRfnLGxzhvG8OIKwRE%3D",
+      "image_path": "projects/Multimedia_Demo/chapter_visuals/chapter_1_art.png",
+      "prompt_used": "Create a cinematic composition, dramatic lighting, film quality artwork depicting: A lone warrior stands on a cliff overlooking a vast, mystical forest shrouded in morning mist. Ancient ruins peek through the canopy below.\n        \n        Style: cinematic\n        Focus: The key dramatic moment or setting from the scene\n        Mood: Match the emotional tone of the scene\n        Quality: High detail, professional artwork suitable for publication\n        Composition: Visually striking, suitable for chapter illustration",
+      "engine_used": "dalle-3"
+    }
+  ]
+}

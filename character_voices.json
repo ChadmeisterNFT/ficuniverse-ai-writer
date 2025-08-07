@@ -1,0 +1,24 @@
+{
+  "Aria": {
+    "style": "thoughtful, poetic",
+    "tone": "introspective",
+    "speech_patterns": "uses metaphors frequently",
+    "vocabulary": "standard",
+    "accent_notes": "",
+    "personality_voice": "philosophical, questioning",
+    "example_phrases": "It's like..., I wonder if..., Perhaps...",
+    "voice_notes": "",
+    "last_updated": "2025-08-07T10:20:12.983195"
+  },
+  "Rex": {
+    "style": "terse, direct",
+    "tone": "sarcastic",
+    "speech_patterns": "clipped sentences, rhetorical questions",
+    "vocabulary": "standard",
+    "accent_notes": "",
+    "personality_voice": "cynical, witty",
+    "example_phrases": "Really? Sure. Whatever.",
+    "voice_notes": "",
+    "last_updated": "2025-08-07T10:20:12.985103"
+  }
+}

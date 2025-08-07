@@ -1,0 +1,32 @@
+{
+  "characters": {
+    "Zara Kim": {
+      "description": "Elite corporate hacker with neural implants",
+      "first_appeared": 1,
+      "added": "2025-08-07T04:56:55.102558"
+    },
+    "Marcus Chen": {
+      "description": "Zara's former partner, now working for the corporation",
+      "first_appeared": 1,
+      "added": "2025-08-07T04:56:55.102567"
+    }
+  },
+  "locations": {
+    "Neo-Shanghai Undercity": {
+      "description": "Hidden digital bazaar beneath the city",
+      "first_appeared": 1,
+      "added": "2025-08-07T04:56:55.102562"
+    }
+  },
+  "terms": {
+    "NeuroLink": {
+      "description": "Direct brain-to-internet connection technology",
+      "first_appeared": 1,
+      "added": "2025-08-07T04:56:55.102565"
+    }
+  },
+  "events": [],
+  "timeline": [],
+  "created": "2025-08-07T04:56:55.102542",
+  "last_updated": "2025-08-07T04:56:55.103033"
+}
